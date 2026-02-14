@@ -1,0 +1,317 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" href="https://public-frontend-cos.metadl.com/mgx/img/favicon_atoms.ico" type="image/x-icon">
+    <title>Warung mip sudut - Kuliner terbaik di indonesia dan dunia</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="./style.css">
+</head>
+
+<body>
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="#" class="logo">
+                <span class="logo-icon">🍽️</span>
+                <span class="logo-text">Warung mipsudut</span>
+            </a>
+            <ul class="nav-links">
+                <li><a href="#home" class="nav-link active">Beranda</a></li>
+                <li><a href="#menu" class="nav-link">Menu</a></li>
+                <li><a href="#about" class="nav-link">Tentang</a></li>
+                <li><a href="#contact" class="nav-link">Kontak</a></li>
+            </ul>
+            <div class="nav-actions">
+                <button class="cart-btn" id="cartBtn">
+                    <span class="cart-icon">🛒</span>
+                    <span class="cart-count" id="cartCount">0</span>
+                </button>
+                <button class="history-btn" id="historyBtn">
+                    <span>📋</span>
+                    <span>Riwayat</span>
+                </button>
+            </div>
+            <button class="mobile-menu-btn" id="mobileMenuBtn">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <h1 class="hero-title">Nikmati Cita Rasa <span class="highlight">mipsudut</span></h1>
+            <p class="hero-subtitle">menyajikan pengalaman makan dogreng kontemporer dengan bahan organik pilihan</p>
+            <div class="hero-buttons">
+                <a href="#menu" class="btn btn-primary">Lihat Menu</a>
+                <a href="#about" class="btn btn-secondary">Tentang Kami</a>
+            </div>
+        </div>
+        <div class="hero-scroll">
+            <span>Scroll ke bawah</span>
+            <div class="scroll-arrow"></div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section class="features">
+        <div class="container">
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon">🍳</div>
+                    <h3>Bahan Segar</h3>
+                    <p>Menggunakan bahan-bahan segar berkualitas tinggi setiap hari</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">⚡</div>
+                    <h3>Pengiriman Cepat</h3>
+                    <p>Pesanan diantar dalam waktu 1 jam ke lokasi anda</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">👨‍🍳</div>
+                    <h3>Chef Berpengalaman</h3>
+                    <p>Dimasak oleh chef profesional yang bernama mipsudut dengan pengalaman 1000 tahun</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">💰</div>
+                    <h3>Harga Terjangkau</h3>
+                    <p>Kualitas premium dengan harga yang ramah di kantong</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Menu Section -->
+    <section class="menu-section" id="menu">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-badge">Menu Kami</span>
+                <h2 class="section-title">Pilihan Menu Lezat</h2>
+                <p class="section-subtitle">Berbagai pilihan menu autentik Indonesia yang menggugah selera</p>
+            </div>
+            
+            <!-- Category Tabs -->
+            <div class="category-tabs">
+                <button class="tab-btn active" data-category="all">Semua</button>
+                <button class="tab-btn" data-category="makanan">Makanan</button>
+                <button class="tab-btn" data-category="minuman">Minuman</button>
+            </div>
+
+            <!-- Menu Grid -->
+            <div class="menu-grid" id="menuGrid">
+                <!-- Menu items will be dynamically loaded -->
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about-section" id="about">
+        <div class="container">
+            <div class="about-content">
+                <div class="about-text">
+                    <span class="section-badge">Tentang Kami</span>
+                    <h2 class="section-title">Warung mipsudut</h2>
+                    <p>Warung mipsudut hadir untuk membawa cita rasa autentik masakan Indonesia ke meja makan Anda. Dengan resep turun-temurun dan bahan-bahan organik pilihan, kami berkomitmen menyajikan hidangan terbaik.</p>
+                    <p>Didirikan pada 1 masehi, kami telah melayani ribuan pelanggan dengan kepuasan tinggi. Setiap hidangan dibuat dengan penuh cinta dan dedikasi untuk menghadirkan pengalaman kuliner yang tak terlupakan.</p>
+                    <div class="about-stats">
+                        <div class="stat">
+                            <span class="stat-number">5000+</span>
+                            <span class="stat-label">Pelanggan ngamuk</span>
+                        </div>
+                        <div class="stat">
+                            <span class="stat-number">20+</span>
+                            <span class="stat-label">Menu Pilihan</span>
+                        </div>
+                        <div class="stat">
+                            <span class="stat-number">4.9</span>
+                            <span class="stat-label">Rating</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-image">
+                    <img src="https://mgx-backend-cdn.metadl.com/generate/images/682726/2026-02-14/366e8fdb-0054-4c06-abc2-0b65edbeaebb.png" alt="Warung Nusantara">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact-section" id="contact">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-badge">Hubungi Kami</span>
+                <h2 class="section-title">Informasi Kontak</h2>
+            </div>
+            <div class="contact-grid">
+                <div class="contact-card">
+                    <div class="contact-icon">📍</div>
+                    <h3>Alamat</h3>
+                    <p>warung mipsudut JL.gunung karang, pandeglang jawa barat<br>indonesia, 42219</p>
+                </div>
+                <div class="contact-card">
+                    <div class="contact-icon">📞</div>
+                    <h3>Telepon</h3>
+                    <p>+62 831-6262-6311<br></p>
+                </div>
+                <div class="contact-card">
+                    <div class="contact-icon">🕐</div>
+                    <h3>Jam Operasional</h3>
+                    <p>jualan terus sampe umroh <br>10:00 - 22:00 WIB</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <span class="logo-icon">🍽️</span>
+                    <span class="logo-text">Warung mipsudut</span>
+                    <p>Membawa cita rasa autentik Indonesia ke meja makan Anda.</p>
+                </div>
+                <div class="footer-links">
+                    <h4>Menu</h4>
+                    <ul>
+                        <li><a href="#home">Beranda</a></li>
+                        <li><a href="#menu">Menu</a></li>
+                        <li><a href="#about">Tentang</a></li>
+                        <li><a href="#contact">Kontak</a></li>
+                    </ul>
+                </div>
+                <div class="footer-social">
+                    <h4>Ikuti Kami</h4>
+                    <div class="social-links">
+                        <a href="#" class="social-link">🎁</a>
+                        <a href="#" class="social-link">📸</a>
+                        <a href="#" class="social-link">🐦</a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Warung Nusantara. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Cart Modal -->
+    <div class="modal-overlay" id="cartModal">
+        <div class="modal">
+            <div class="modal-header">
+                <h2>🛒 Keranjang Belanja</h2>
+                <button class="modal-close" id="closeCart">&times;</button>
+            </div>
+            <div class="modal-body">
+                <div class="cart-items" id="cartItems">
+                    <!-- Cart items will be dynamically loaded -->
+                </div>
+                <div class="cart-empty" id="cartEmpty">
+                    <span class="empty-icon">🛒</span>
+                    <p>Keranjang Anda kosong</p>
+                    <a href="#menu" class="btn btn-primary" id="browseMenu">Lihat Menu</a>
+                </div>
+            </div>
+            <div class="modal-footer" id="cartFooter">
+                <div class="cart-total">
+                    <span>Total:</span>
+                    <span class="total-price" id="totalPrice">Rp 0</span>
+                </div>
+                <button class="btn btn-primary btn-checkout" id="checkoutBtn">Checkout</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Order Form Modal -->
+    <div class="modal-overlay" id="orderModal">
+        <div class="modal">
+            <div class="modal-header">
+                <h2>📝 Form Pemesanan</h2>
+                <button class="modal-close" id="closeOrder">&times;</button>
+            </div>
+            <div class="modal-body">
+                <form id="orderForm">
+                    <div class="form-group">
+                        <label for="customerName">Nama Lengkap *</label>
+                        <input type="text" id="customerName" name="customerName" required placeholder="Masukkan nama lengkap">
+                    </div>
+                    <div class="form-group">
+                        <label for="customerPhone">Nomor Telepon *</label>
+                        <input type="tel" id="customerPhone" name="customerPhone" required placeholder="Contoh: 081234567890">
+                    </div>
+                    <div class="form-group">
+                        <label for="customerAddress">Alamat Pengiriman *</label>
+                        <textarea id="customerAddress" name="customerAddress" required placeholder="Masukkan alamat lengkap"></textarea>
+                    </div>
+                    <div class="form-group">
+                        <label for="customerNotes">Catatan (Opsional)</label>
+                        <textarea id="customerNotes" name="customerNotes" placeholder="Contoh: Tidak pedas, tanpa bawang, dll"></textarea>
+                    </div>
+                    <div class="order-summary">
+                        <h3>Ringkasan Pesanan</h3>
+                        <div id="orderSummaryItems"></div>
+                        <div class="order-total">
+                            <span>Total Pembayaran:</span>
+                            <span id="orderTotal">Rp 0</span>
+                        </div>
+                    </div>
+                    <button type="submit" class="btn btn-primary btn-full">Konfirmasi Pesanan</button>
+                </form>
+            </div>
+        </div>
+    </div>
+
+    <!-- Order History Modal -->
+    <div class="modal-overlay" id="historyModal">
+        <div class="modal modal-large">
+            <div class="modal-header">
+                <h2>📋 Riwayat Pesanan</h2>
+                <button class="modal-close" id="closeHistory">&times;</button>
+            </div>
+            <div class="modal-body">
+                <div class="history-list" id="historyList">
+                    <!-- Order history will be dynamically loaded -->
+                </div>
+                <div class="history-empty" id="historyEmpty">
+                    <span class="empty-icon">📋</span>
+                    <p>Belum ada riwayat pesanan</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Success Modal -->
+    <div class="modal-overlay" id="successModal">
+        <div class="modal modal-small">
+            <div class="modal-body success-content">
+                <div class="success-icon">✅</div>
+                <h2>Pesanan Berhasil!</h2>
+                <p>Terima kasih telah memesan di Warung mipsudut. Pesanan Anda sedang diproses.</p>
+                <p class="order-id">ID Pesanan: <span id="orderId"></span></p>
+                <button class="btn btn-primary" id="closeSuccess">Tutup</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Mobile Menu -->
+    <div class="mobile-menu" id="mobileMenu">
+        <ul class="mobile-nav-links">
+            <li><a href="#home" class="mobile-nav-link">Beranda</a></li>
+            <li><a href="#menu" class="mobile-nav-link">Menu</a></li>
+            <li><a href="#about" class="mobile-nav-link">Tentang</a></li>
+            <li><a href="#contact" class="mobile-nav-link">Kontak</a></li>
+        </ul>
+    </div>
+
+    <script type="module" src="./script.js"></script>
+</body>
+
+</html>
